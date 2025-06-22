@@ -1,0 +1,1 @@
+Welcome to the `inputman` wiki. This aims to explain and document the full functionality of `inputman`.
